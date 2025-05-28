@@ -1,1 +1,6 @@
-Welcome to the review wiki!
+## 기술 도입
+
+### 별점 통계 기술 도입 고민 과정 
+
+
+## 트러블 슈팅
